@@ -48,3 +48,7 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+https://github.com/mrousavy/Colorwaver
+https://github.com/mrousavy/react-native-vision-camera
+https://www.npmjs.com/package/@closetothe/vision-camera-color-detector
